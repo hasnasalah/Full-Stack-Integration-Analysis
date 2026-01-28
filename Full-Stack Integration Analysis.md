@@ -7,3 +7,10 @@ CORS exists to prevent unknown websites from making unauthorized requests. The e
 So to prevent this CORS error to occur we use the cors middleware in Express By enabling CORS on the backend it is basicly just enabling the frontend url, the server tells the browser that cross-origin requests are permitted.
 
 # Environment Management:
+Hardcoding API URLs directly into frontend code is considered bad practice because it exposes sensitive data into github. If the API URL changes developers for exapmle the developers need to change the source code all over again otherwise they would need to change only the environment varible only.
+
+# Data Fetching Trade-offs
+
+Fetch API and the axios library can be used to make HTTP requests, but they involve trade-offs. The fetch API is built into the browser and don't need any dependencies. but, it requires more code for tasks like error handling and JSON transformation.
+
+otherwise Axios, provides a cleaner syntax, automatic JSON transformation, good error handling, and support for request/response interceptors. but it needs external dependencies. For larger applications, axios is usually preferred , while fetch may be good for smaller apps.
